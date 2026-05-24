@@ -1,74 +1,88 @@
-1. What is LLM?
-   A type of artificial intelligence model trained on huge text datasets using deep learning (usually transformer architectures).
+# AI Basics
 
-Capabilities:
+## What is LLM?
 
-1. Text Generation (Chatbots, Content Creation)
+A **Large Language Model (LLM)** is a type of artificial intelligence model trained on huge text datasets using deep learning (usually transformer architectures).
 
-2. Summarization and Translation
+### Capabilities
 
-3. Code Generation and Debugging
+- Text Generation (Chatbots, Content Creation)
+- Summarization and Translation
+- Code Generation and Debugging
+- Question Answering and Reasoning
 
-4. Question Answering and Reasoning
+### Examples
 
-Examples: GPT (OpenAI), Claude (Anthropic), Gemini (Google), LLaMA (Meta), BERT.
+- GPT (OpenAI)
+- Claude (Anthropic)
+- Gemini (Google)
+- LLaMA (Meta)
+- BERT
 
-How it works:
+---
 
-1. Tokenization → Breaks text into tokens (subword units).
+## How It Works
 
-2. Training → The model learns statistical patterns and relationships between tokens across billions of examples.
+1. **Tokenization** → Breaks text into tokens (subword units).
+2. **Training** → Learns statistical patterns and relationships between tokens across billions of examples.
+3. **Attention Mechanism** → Transformer architecture uses “attention” to weigh which words matter most in context.
+4. **Prediction** → Generates text by predicting the next token, one step at a time, creating coherent sentences.
 
-3. Attention Mechanism → The transformer architecture uses “attention” to weigh which words matter most in context.
+![LLM Workflow Diagram](img/LLM_Process_Cycle.png)
 
-4. Prediction → The model generates text by predicting the next token, one step at a time, creating coherent sentences.
+---
 
-5. What is Token?
-   The smallest unit of text an LLM processes. When we send text to LLM it converts it into tokens because LLM's dont see text as whole sentence they see sequence of tokens
+## What is a Token?
 
-Examples:
+The smallest unit of text an LLM processes.  
+LLMs don’t see text as whole sentences; they see sequences of tokens.
 
-A token can be a single word (dog), part of a word (ing), or even punctuation (.).
+### Examples
 
-"Hello world"
+- A token can be a single word (`dog`), part of a word (`ing`), or punctuation (`.`).
+- `"Hello world"` might become:  
+  `["Hello", " world"]`
 
-Might become:
+👉 **Note:** AI pricing and limits depend on tokens.  
+🔗 [Token Calculator](https://tiktokenizer.vercel.app/)
 
-["Hello", " world"]
+---
 
-AI pricing and limits depend on tokens.
+## What is a Context Window?
 
-https://tiktokenizer.vercel.app/ for Token calculation
+The maximum number of tokens the model can “remember” at once.  
+Think of it as the model’s **short-term memory**.
 
-3. What is Context Window?
-   The maximum number of tokens the model can “remember” at once. can say Model short term memory
-   Examples:
+### Examples
 
-GPT-3 had a context window of ~4,000 tokens.
+- GPT‑3 → ~4,000 tokens
+- GPT‑4 → up to ~128,000 tokens (depending on version)
 
-GPT-4 can handle up to ~128,000 tokens (depending on version).
+### Why It Matters
 
-Why it matters:
+- If input + output exceeds the context window, older parts of the conversation get “forgotten.”
+- Larger context windows allow handling long documents, entire books, or extended conversations.
 
-If your input + output exceeds the context window, older parts of the conversation get “forgotten.”
+---
 
-Larger context windows allow handling long documents, entire books, or extended conversations.
+## What is Temperature?
 
-4. What is Temprature
-   Temprature is a parameter that controls the creativity vs. predictability of the model’s output.
+A parameter that controls the **creativity vs. predictability** of the model’s output.
 
-Range: Usually between 0 and 1 (sometimes higher).
+### Range
 
-Effects:
+- Usually between **0 and 1** (sometimes higher).
 
-Low temperature (≈0): Output is deterministic, safe, and repetitive. The model picks the most likely next token.
+### Effects
 
-High temperature (≈1): Output is more random, creative, and diverse. The model explores less likely tokens.
+- **Low temperature (~0):** Deterministic, safe, repetitive. Picks the most likely next token.
+- **High temperature (~1):** Random, creative, diverse. Explores less likely tokens.
 
-Example:
+### Example
 
-Prompt: “Write a poem about the moon.”
+**Prompt:** “Write a poem about the moon.”
 
-Temp 0: “The moon is bright. It shines at night.”
-
-Temp 1: “Silver lantern drifting through velvet skies, whispering secrets to restless tides.”
+- **Temp 0:**  
+  _“The moon is bright. It shines at night.”_
+- **Temp 1:**  
+  _“Silver lantern drifting through velvet skies, whispering secrets to restless tides.”_
