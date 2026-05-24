@@ -1,0 +1,15 @@
+D:\My Practice\AI Learning\AI-Learning-Journey\Week1\AiConsoleChat\bin\Debug\net9.0\AiConsoleChat.exe
+D:\My Practice\AI Learning\AI-Learning-Journey\Week1\AiConsoleChat\bin\Debug\net9.0\AiConsoleChat.deps.json
+D:\My Practice\AI Learning\AI-Learning-Journey\Week1\AiConsoleChat\bin\Debug\net9.0\AiConsoleChat.runtimeconfig.json
+D:\My Practice\AI Learning\AI-Learning-Journey\Week1\AiConsoleChat\bin\Debug\net9.0\AiConsoleChat.dll
+D:\My Practice\AI Learning\AI-Learning-Journey\Week1\AiConsoleChat\bin\Debug\net9.0\AiConsoleChat.pdb
+D:\My Practice\AI Learning\AI-Learning-Journey\Week1\AiConsoleChat\obj\Debug\net9.0\AiConsoleChat.GeneratedMSBuildEditorConfig.editorconfig
+D:\My Practice\AI Learning\AI-Learning-Journey\Week1\AiConsoleChat\obj\Debug\net9.0\AiConsoleChat.AssemblyInfoInputs.cache
+D:\My Practice\AI Learning\AI-Learning-Journey\Week1\AiConsoleChat\obj\Debug\net9.0\AiConsoleChat.AssemblyInfo.cs
+D:\My Practice\AI Learning\AI-Learning-Journey\Week1\AiConsoleChat\obj\Debug\net9.0\AiConsoleChat.csproj.CoreCompileInputs.cache
+D:\My Practice\AI Learning\AI-Learning-Journey\Week1\AiConsoleChat\obj\Debug\net9.0\AiConsoleChat.sourcelink.json
+D:\My Practice\AI Learning\AI-Learning-Journey\Week1\AiConsoleChat\obj\Debug\net9.0\AiConsoleChat.dll
+D:\My Practice\AI Learning\AI-Learning-Journey\Week1\AiConsoleChat\obj\Debug\net9.0\refint\AiConsoleChat.dll
+D:\My Practice\AI Learning\AI-Learning-Journey\Week1\AiConsoleChat\obj\Debug\net9.0\AiConsoleChat.pdb
+D:\My Practice\AI Learning\AI-Learning-Journey\Week1\AiConsoleChat\obj\Debug\net9.0\AiConsoleChat.genruntimeconfig.cache
+D:\My Practice\AI Learning\AI-Learning-Journey\Week1\AiConsoleChat\obj\Debug\net9.0\ref\AiConsoleChat.dll
